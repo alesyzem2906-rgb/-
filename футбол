@@ -1,0 +1,217 @@
+., [15.12.2025 16:44]
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Футбол – гра мільйонів</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(90deg, #006400, #008000);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        nav {
+            background-color: #003300;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1.5rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ffcc00;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #006400;
+            border-bottom: 3px solid #ffcc00;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .img-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .img-grid img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .img-grid img:hover {
+            transform: scale(1.03);
+        }
+        .fact-box {
+            background: #e9ffe9;
+            border-left: 5px solid #008000;
+            padding: 1rem;
+            margin: 1.5rem 0;
+        }
+        footer {
+            background-color: #003300;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+        ul, ol {
+            padding-left: 2rem;
+            margin: 1rem 0;
+        }
+        li {
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .img-grid {
+                grid-template-columns: 1fr;
+            }
+            header h1 {
+                font-size: 2.2rem;
+            }
+            nav a {
+                display: block;
+                margin: 0.8rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>⚽ Футбол – гра мільйонів</h1>
+        <p>Історія, правила, чемпіони та захопливі факти про найпопулярніший спорт у світі</p>
+    </header>
+
+    <nav>
+        <a href="#history">Історія</a>
+        <a href="#rules">Правила</a>
+        <a href="#legends">Легенди</a>
+        <a href="#leagues">Ліги</a>
+        <a href="#gallery">Галерея</a>
+    </nav>
+
+    <div class="container">
+        <section id="history">
+            <h2>📜 Історія футболу</h2>
+            <p>Футбол у сучасному вигляді виник у Англії в XIX столітті. Перші офіційні правила були прийняті 1863 року, коли була заснована Футбольна асоціація Англії. Проте гри з м'ячем, схожі на футбол, існували ще в давнину у різних культурах – від китайської «цуджу» до римської «харпастум».</p>
+            <div class="fact-box">
+
+., [15.12.2025 16:44]
+<strong>Цікавий факт:</strong> Перший офіційний міжнародний матч відбувся між Шотландією та Англією 1872 року. Рахунок – 0:0.
+            </div>
+            <div class="img-grid">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/1863_Laws_of_the_Game.jpg/800px-1863_Laws_of_the_Game.jpg" alt="Перші правила футболу 1863">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Football_match_at_the_1908_Summer_Olympics.jpg/800px-Football_match_at_the_1908_Summer_Olympics.jpg" alt="Футбол на Олімпіаді 1908">
+            </div>
+        </section>
+
+        <section id="rules">
+            <h2>📏 Основні правила</h2>
+            <ul>
+                <li>Гра триває 90 хвилин (два тайми по 45 хв).</li>
+                <li>На полі від кожної команди по 11 гравців (включаючи воротаря).</li>
+                <li>М'яч забивають у ворота суперника, торкатися його руками (крім воротаря у своїй штрафній) заборонено.</li>
+                <li>Порушення правил караються штрафними, пенальті або жовтими/червоними картками.</li>
+                <li>Офсайд – один із найважливіших та найскладніших правил.</li>
+            </ul>
+            <div class="img-grid">
+                <img src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Футбольне поле з розміткою">
+                <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Арбітр показує картку">
+            </div>
+        </section>
+
+        <section id="legends">
+            <h2>🌟 Легенди футболу</h2>
+            <p>Історія футболу наповнена іменами, які надихають мільйони. Ось кілька з них:</p>
+            <ol>
+                <li><strong>Пеле</strong> (Бразилія) – єдиний футболіст, який тричі виграв Кубок світу.</li>
+                <li><strong>Дієго Марадона</strong> (Аргентина) – автор «Руки Бога» та найкращого голу століття на ЧС-1986.</li>
+                <li><strong>Ліонель Мессі</strong> (Аргентина) – рекордсмен за кількістю «Золотих м'ячів» (8).</li>
+                <li><strong>Кріштіану Роналду</strong> (Португалія) – один з найрезультативніших гравців усіх часів.</li>
+                <li><strong>Зінедін Зідан</strong> (Франція) – володар «Золотого м'яча», геній техніки.</li>
+            </ol>
+            <div class="img-grid">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Pele_%281197%29.jpg/800px-Pele_%281197%29.jpg" alt="Пеле">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Lionel_Messi_20180626.jpg/800px-Lionel_Messi_20180626.jpg" alt="Ліонель Мессі">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cristiano_Ronaldo_2018.jpg/800px-Cristiano_Ronaldo_2018.jpg" alt="Кріштіану Роналду">
+            </div>
+        </section>
+
+        <section id="leagues">
+            <h2>🏆 Найвідоміші ліги та турніри</h2>
+            <ul>
+                <li>Чемпіонат світу з футболу (ФІФА)</li>
+                <li>Ліга чемпіонів УЄФА</li>
+                <li>Англійська Прем'єр-ліга</li>
+                <li>Іспанська Ла Ліга</li>
+                <li>Італійська Серія A</li>
+                <li>Німецька Бундесліга</li>
+                <li>Українська Прем'єр-ліга</li>
+            </ul>
+            <div class="fact-box">
+                <strong>Статистика:</strong> Найбільше перемог у Лізі чемпіонів має «Реал Мадрид» – 14 трофеїв.
+            </div>
+            <div class="img-grid">
+                <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Кубок світу ФІФА">
+                <img src="https://images.unsplash.com/photo-1598880940085-48f26d5a8e49?ixlib=rb-4.0.3&auto=format&fit=crop&w-800&q=80" alt="Ліга чемпіонів">
+            </div>
+        </section>
+
+., [15.12.2025 16:44]
+<section id="gallery">
+            <h2>📸 Галерея футбольних моментів</h2>
+            <p>Найкращі емоції, голи та тріумфи в історії футболу:</p>
+            <div class="img-grid">
+                <img src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Гол у ворота">
+                <img src="https://images.unsplash.com/photo-1577223625818-75bc1f2ac0e5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Святкування гола">
+                <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Фанати на трибунах">
+                <img src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Тренування">
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2024 Сайт про футбол. Всі права захищені.</p>
+        <p>З любов'ю до гри мільйонів ❤️⚽</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">Використані джерела: Wikipedia, Unsplash, UEFA.com</p>
+    </footer>
+</body>
+</html>
